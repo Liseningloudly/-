@@ -19,3 +19,17 @@ meta_batch_run_file
 直接执行已有 .ses 会话文件。  
 返回同样的执行结果结构。  
 实现位置：[meta_mcp_server.py]
+
+安装教程
+环境准备（Windows）安装 Python 3.10+（项目里用的是 3.12）。
+先进入项目目录：cd "E:\"
+
+
+创建/启用虚拟环境（推荐）
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+安装 MCP 运行时
+pip install mcp
+安装项目依赖
+pip install -r requirements.txt
