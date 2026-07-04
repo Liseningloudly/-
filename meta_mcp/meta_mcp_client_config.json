@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "meta-mcp-server": {
+      "command": "python",
+      "args": [
+        "meta mcp/meta_mcp_server.py"
+      ],
+      "env": {
+        "META_POST_BATCH_PATH": "D:/Program Files (x86)/BETA_CAE_Systems/meta_post_v25.1.2/meta_post64.bat"
+      }
+    }
+  }
+}
