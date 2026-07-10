@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "meta-mcp-server": {
+      "command": "python",
+      "args": [
+        "meta mcp/meta_mcp_server.py"
+      ],
+      "env": {
+        "META_POST_BATCH_PATH": "${META_POST_BATCH_PATH}",
+        "META_MCP_HOME": "${META_MCP_HOME}"
+      }
+    }
+  }
+}
